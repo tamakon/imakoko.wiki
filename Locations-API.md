@@ -3,11 +3,11 @@ Locations API manages location information used by "imakoko". location informati
 Locations API supports two method - `GET` and `POST`. see below for more detail.
 
 # API Path
-Locations API path is `api/locations/`. If you starts up your server on http://localhost:3000/, then Locations API's URL is http://loalhost:3000/api/locations/
+Locations API path is `api/locations/`. If you start up your server on http://localhost:3000/, then Locations API's URL is http://loalhost:3000/api/locations/
 
 # POST location
 Posts specified location into "imakoko" database and responses passcode of the specified location.
-Accepts `application/json` and also produces `application/json`. request and response body is following.
+Accepts `application/json` and also produces `application/json`. The spec of request body and response body is follow.
 
 ## Request Body
 |property|type|description|
@@ -37,4 +37,3 @@ Accepts `application/json` and also produces `application/json`. request and res
   "passcode": "1234"
 }
 ```
-
